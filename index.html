@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Grand Embankment · The complaint challenge</title>
+<meta name="claude:search" content="A gamified e-learning module set in a London luxury hotel. Learners play a new front desk agent, handle five increasingly difficult guest complaints using the LAST service recovery model (Listen, Apologise, Solve, Thank), watch a guest mood meter rise and fall, earn points, streaks and star reviews, and ride a lift from the Lobby to the Penthouse. Art Deco navy and brass design with a Training Room of activities first.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="title" class="title">
+  <div class="tbg" aria-hidden="true"></div>
+  <div class="tframe" aria-hidden="true"></div>
+  <div class="tin">
+    <p class="tkick">The Grand Embankment · London</p>
+    <h1>The complaint<br>challenge</h1>
+    <p class="tsub">Turn an unhappy guest into one who comes back.</p>
+    <div class="tbtns"><button id="start" class="gold">Start your shift</button><button id="resume" class="ghost" hidden>Continue where you left off</button></div>
+    <ul class="tchips"><li>About 20 minutes</li><li>6 guests, 6 floors</li><li>Audio with captions</li></ul>
+    <div class="tguests" aria-hidden="true">
+      <img src="images/hendersons.jpg" alt=""><img src="images/raj.jpg" alt=""><img src="images/aisha.jpg" alt=""><img src="images/nguyens.jpg" alt=""><img src="images/brett.jpg" alt=""><img src="images/fitzgeralds.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<div id="game" class="game" hidden>
+  <header class="top">
+    <p class="brand">The Grand Embankment</p>
+    <p id="where" class="where"></p>
+    <div class="hud">
+      <div><span>Score</span><b id="score">0</b></div>
+      <div><span>Streak</span><b id="streak">0</b></div>
+      <button id="sound" class="sound" aria-pressed="true" aria-label="Sound on"></button>
+    </div>
+  </header>
+  <div class="body">
+    <aside class="rail" aria-label="Your progress">
+      <div class="dial" id="dial"></div>
+      <ol class="floors" id="floors"></ol>
+    </aside>
+    <main id="main" class="main" tabindex="-1"></main>
+    <aside class="meterbox" id="meterbox" hidden></aside>
+  </div>
+  <footer class="nav">
+    <button id="back" class="navbtn">Back</button>
+    <p id="lockmsg" class="lockmsg" hidden>Finish this to continue</p>
+    <button id="next" class="navbtn gold">Continue</button>
+  </footer>
+</div>
+<div id="toast" class="toast" aria-live="polite"></div>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

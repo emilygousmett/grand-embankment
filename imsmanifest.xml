@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="grand-embankment" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+  <organizations default="org1">
+    <organization identifier="org1">
+      <title>The Grand Embankment: the complaint challenge</title>
+      <item identifier="item1" identifierref="res1"><title>The complaint challenge</title><adlcp:masteryscore>0</adlcp:masteryscore></item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="res1" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="app.js"/><file href="audio/lobby-sue.mp3"/><file href="audio/l1-raj.mp3"/><file href="audio/l2-aisha.mp3"/><file href="audio/l3-kate.mp3"/><file href="audio/l4-brett.mp3"/><file href="audio/ph-caroline.mp3"/><file href="audio/w01-leanne.mp3"/><file href="audio/ph-leanne.mp3"/><file href="content.js"/><file href="images/aisha.jpg"/><file href="images/brett.jpg"/><file href="images/fitzgeralds.jpg"/><file href="images/hendersons.jpg"/><file href="images/leanne.jpg"/><file href="images/lobby.jpg"/><file href="images/nguyens.jpg"/><file href="images/raj.jpg"/><file href="index.html"/><file href="pocket-card.pdf"/><file href="styles.css"/>
+    </resource>
+  </resources>
+</manifest>
